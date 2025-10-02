@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sentinelhub
+numpy
+python-multipart 
+# python-multipart là phụ thuộc cần thiết cho việc xử lý form của FastAPI, nên thêm vào để đảm bảo tương thích
