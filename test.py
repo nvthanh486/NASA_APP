@@ -20,8 +20,8 @@ app = FastAPI()
 # 1. Cấu hình Sentinel Hub
 # ==============================
 config = SHConfig()
-config.sh_client_id = "f1f5e3a0-413f-4458-b04f-32e16e4c6a25"
-config.sh_client_secret = "Fgy1NoeVFKW1bXYNXiWd0nS6rowOAtVL"
+config.sh_client_id = "YOUR_SENTINEL_HUB_CLIENT_ID"
+config.sh_client_secret = "YOUR_SENTINEL_HUB_CLIENT_SECRET"
 
 # ==============================
 # 2. Input/Output mặc định
